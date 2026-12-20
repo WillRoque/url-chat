@@ -7,6 +7,8 @@
     "socket.io": "1.7.3"
   },
   "scripts": {
+    "dashboard": "node dashboard.js",
+    "test": "node --test dashboard.test.js dashboard.ui.test.js",
     "start": "node index.js"
   },
   "main": "index.js",

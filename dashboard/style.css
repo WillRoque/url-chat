@@ -1,0 +1,23 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f7fa; color: #172539; font: 15px/1.5 system-ui,sans-serif }
+header { background: #14283e; padding: 18px 5%; color: #c4cfda }
+strong { color: white; margin-right: 12px }
+main { width: min(1120px,92%); margin: 42px auto }
+section,nav { display: flex; align-items: center; gap: 10px; flex-wrap: wrap }
+h1 { margin: 0 auto 0 0; letter-spacing: -.04em }
+p { color: #536378 }
+nav { margin: 26px 0 16px }
+button,input { padding: 10px 14px; font: inherit; border: 1px solid #d6dde4; border-radius: 8px; background: white; color: inherit }
+button { cursor: pointer; font-weight: 600 }
+button:hover { background: #e2eef0 }
+[aria-pressed=true], [aria-pressed=true]:hover { color: white; background: #08695f }
+[type=search] { flex: 1; min-width: min(300px,100%) }
+main>div { overflow: auto; margin-top: 20px; border-radius: 10px; border: 1px solid #dde4eb }
+table { width: 100%; background: white; border-collapse: collapse; text-align: left; min-width: 680px }
+th,td { padding: 14px 16px; border-bottom: 1px solid #edf0f4; vertical-align: top; overflow-wrap: anywhere; white-space: pre-wrap; max-width: 420px }
+th { color: #506074; font-size: 13px; background: #ecf1f5 }
+td:first-child { width: 175px }
+td a { color: #08695f; font-weight: 600; text-underline-offset: 3px }
+td a:hover { color: #00463f }
+td button { display: block; padding: 0; text-align: left; border: none; color: #08695f; overflow-wrap: anywhere; max-width: 100% }
+small { display: block; color: #607087; font: 12px/1.7 monospace }

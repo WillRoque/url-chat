@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activity · URL Chat</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/dashboard.js"></script>
+<header><strong>URL Chat</strong> / Administration</header>
+<main>
+<section><h1>Chat activity</h1><button id="refresh">↻ Refresh</button></section>
+<p id="status" role="status"></p>
+<nav aria-label="Activity view">
+<button aria-pressed="true">Messages</button><button>Rooms</button><button>Users</button>
+</nav>
+<section>
+<input type="search" aria-label="Search activity" placeholder="Search messages, URLs, users or room IDs">
+<input type="date" aria-label="Filter by local date">
+<button id="clear">Clear</button>
+</section>
+<div><table><thead></thead><tbody></tbody></table></div>
+<p id="empty" hidden>No matching messages</p>
+</main>
+</html>

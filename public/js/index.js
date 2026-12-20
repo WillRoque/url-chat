@@ -137,7 +137,6 @@ function getCurrentTabUrl(callback) {
     var tab = tabs[0];
     var url = tab.url;
 
-    console.log('You are in the chat of the url: ' + url);
 
     callback(url);
   });
